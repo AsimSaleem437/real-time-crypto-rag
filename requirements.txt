@@ -1,0 +1,16 @@
+# Core dependencies
+requests==2.31.0
+websockets==11.0.3
+feedparser==6.0.10
+rich==13.3.4
+python-dotenv==1.0.0
+
+# Embedding and vector search
+sentence-transformers==2.2.2
+faiss-cpu==1.7.4
+
+# LLM integration (OpenAI)
+openai==1.0.0
+
+# Optional utilities
+numpy>=1.24.0
